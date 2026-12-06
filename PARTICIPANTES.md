@@ -11,7 +11,7 @@ Ao adicionar o seu nome, por favor observe:
   nome, email ou URL do Github pages forem muito longos pro espacejamento
   atual.
 
-| Murilo Bueno de Lima            | murilolima1607@gmail.com                |https://github.com/MuriloBueno15          |
+
 | Abraão Nascimento Carvalho      | abraaocrvlhodev@gmail.com               | https://github.com/abraaocrvlhodev        |
 | Adilson Boson Almeida Junior    | adboson@gmail.com                       | https://github.com/adboson                |
 | Adolfo Gustavo Serra Seca Neto  | adolfo.usp@gmail.com                    | https://github.com/adolfont               |
@@ -320,6 +320,7 @@ Ao adicionar o seu nome, por favor observe:
 | Miracle Temitope Hazzan         | bloomingMi01@gmail.com                  | https://github.com/bloomingmiracle        |
 | Moises Maia Gomes               | dev.mmaia@gmail.com                     | https://github.com/devmmaia               |
 | Murilo de Andrade Melo          | muriloa.melo01@gmail.com                | https://github.com/MuriloAM               |
+| Murilo Bueno de Lima            | murilolima1607@gmail.com                | https://github.com/MuriloBueno15          |
 | Nataniel dos Santos Costa       | natanscosta7@gmail.com                  | https://github.com/NatanTheMan            |
 | Nicholas Borba                  | nicholasborba@gmail.com                 | https://github.com/nkborba                |
 | Nilson Henrique Pereira         | nilsonhenrique777@gmail.com             | https://github.com/Parzival871            |
