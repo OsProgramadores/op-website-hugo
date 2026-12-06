@@ -11,7 +11,7 @@ Ao adicionar o seu nome, por favor observe:
   nome, email ou URL do Github pages forem muito longos pro espacejamento
   atual.
 
-| Murilo Bueno de Lima            | murilolima1607@gmail.com                | https://github.com/MuriloBueno15| 
+| Murilo Bueno de Lima            | murilolima1607@gmail.com                |https://github.com/MuriloBueno15          |
 | Abraão Nascimento Carvalho      | abraaocrvlhodev@gmail.com               | https://github.com/abraaocrvlhodev        |
 | Adilson Boson Almeida Junior    | adboson@gmail.com                       | https://github.com/adboson                |
 | Adolfo Gustavo Serra Seca Neto  | adolfo.usp@gmail.com                    | https://github.com/adolfont               |
