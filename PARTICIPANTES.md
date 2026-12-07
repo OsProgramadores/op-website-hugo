@@ -320,8 +320,8 @@ Ao adicionar o seu nome, por favor observe:
 | Miguel Vitta Alcântara Borges   | miguelvittadev@gmail.com                | https://github.com/miguelvitta            |
 | Miracle Temitope Hazzan         | bloomingMi01@gmail.com                  | https://github.com/bloomingmiracle        |
 | Moises Maia Gomes               | dev.mmaia@gmail.com                     | https://github.com/devmmaia               |
-| Murilo de Andrade Melo          | muriloa.melo01@gmail.com                | https://github.com/MuriloAM               |
 | Murilo Bueno de lima            | murilolima1607@gmail.com                | https://github.com/MuriloBueno15          |
+| Murilo de Andrade Melo          | muriloa.melo01@gmail.com                | https://github.com/MuriloAM               |
 | Nataniel dos Santos Costa       | natanscosta7@gmail.com                  | https://github.com/NatanTheMan            |
 | Nicholas Borba                  | nicholasborba@gmail.com                 | https://github.com/nkborba                |
 | Nilson Henrique Pereira         | nilsonhenrique777@gmail.com             | https://github.com/Parzival871            |
